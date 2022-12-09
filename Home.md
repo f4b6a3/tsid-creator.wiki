@@ -2,7 +2,7 @@
 
 ### What is a TSID?
 
-It's actually quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
+It's quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
 
 TSID Creator is just one implementation of that idea.
 
