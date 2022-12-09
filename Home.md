@@ -4,7 +4,7 @@
 
 It's just a number made up of a timestamp and some random bits.
 
-It's actually quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID). There are already some famous implementations, such as Twitter Snowflake.
+It's actually quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
 
 Someone introduced me to this idea in [an issue](https://github.com/f4b6a3/uuid-creator/issues/9) of another project of mine here on Github.
 
