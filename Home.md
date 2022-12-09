@@ -30,7 +30,7 @@ You can use whatever start date you want in your application. You just need to b
 
 ### Why does the TSID's lifetime end in 69 or 139 years?
 
-Because those two are the time spans that can fit in 41 or 42 bits.
+Because those two are the durations that fit in 41 or 42 bits.
 
 If your programming language or database only has [signed integer](https://en.wikipedia.org/wiki/Signed_number_representations) data types, the first bit of the identifier will be used as a sign bit.
 
