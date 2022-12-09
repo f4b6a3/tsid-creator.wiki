@@ -26,15 +26,11 @@ You can use whatever start date you want in your application. You just need to b
 
 Because those two are the durations that fit in 41 or 42 bits.
 
-If your programming language or database only has [signed integer](https://en.wikipedia.org/wiki/Signed_number_representations) data types, the first bit of the identifier will be used as a sign bit.
+If your programming language or database only supports [signed integer](https://en.wikipedia.org/wiki/Signed_number_representations) data types, the first bit of the identifier will be used as a sign bit. This means that the limit will be reached in 69 years.
 
-This means that, in these languages and databases, the limit will be reached in 69 years. This was the same limit as Twitter Snowflake.
+In languages and databases that support *unsigned* integers, the limit is 139 years.
 
-Not all programming languages and not all databases have an unsigned integer data type. For example, Java and PostgreSQL only have signed integers.
-
-In languages and databases that support unsigned integers, the limit will only be reached in 139 years.
-
-If the identifier is stored in string format or in byte array format, which might not be common for a 64-bit value, the limit will also be 139 years.
+If the identifier is stored in string format or in byte array format, which might not be common for a 64-bit value, the limit is also 139 years.
 
 ### What happens when the timestamp reaches its limit?
 
