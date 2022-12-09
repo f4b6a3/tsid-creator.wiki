@@ -122,7 +122,7 @@ In Twitter Snowflake, this node idea actually consisted of two parts: Datacenter
 
 Because it was the default in Snowflake Twitter IDs.
 
-If you want you can use any number of bits between 0 and 22. But for that you have to change the number of bits of the node identifier.
+If you want you can use any number of bits between 2 and 22. But for that you have to change the number of bits of the node identifier.
 
 ------------------------------------------------------
 
