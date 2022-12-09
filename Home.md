@@ -98,9 +98,9 @@ In some applications it may be more convenient to use a value object than a basi
 
 Because it was the default in Snowflake Twitter IDs.
 
-It was actually 41-bit in Twitter Snowflake. I added 1 bit to turn the TSID into an unsigned integer, doubling the lifetime of TSIDs. I've also done this so that the ordering of the integer is consistent with the ordering of the ID in the Crockford base-32 string.
+In fact, the Twitter Snowflake timestamp is 41 bits long. I added 1 bit to turn the TSID into an *unsigned* integer, doubling the lifetime of TSIDs. It also made integer format sorting consistent with string format sorting.
 
-Some implementations of the concept have different bit counts for timestamps, for example Mastodon has 48 bits.
+Some implementations of the concept have different bit counts for timestamps, for example the Mastodon timestamp is 48 bits long.
 
 In the current implementation of TSID Creator, this number of bits cannot be changed. Maybe in the future.
 
