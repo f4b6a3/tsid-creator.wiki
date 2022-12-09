@@ -64,11 +64,11 @@ I know it's a little confusing. When I first implemented TSID Creator, the last 
 
 ### Why Crockford base-32 encoding?
 
-Because it's ULID encoding and because it's efficient.
+Because it's ULID encoding and because it's very efficient.
 
 Nothing prevents you from encoding the TSID in an encoding of your choice, like [base-62](https://en.wikipedia.org/wiki/Base62) for example.
 
-In the current implementation of TSID Creator, this is the only encoding. Perhaps in the future it will be possible to create strings of TSIDs in other base-n encodings.
+In the current implementation of TSID Creator, this is the only encoding.
 
 ### Why are there 3 TSID variants (256, 1024 and 4096)?
 
@@ -102,7 +102,7 @@ In fact, the Twitter Snowflake timestamp is 41 bits long. I added 1 bit to turn 
 
 Some implementations of the concept have different bit counts for timestamps, for example the Mastodon timestamp is 48 bits long.
 
-In the current implementation of TSID Creator, this number of bits cannot be changed. Maybe in the future.
+In the current implementation of TSID Creator, this number of bits cannot be changed.
 
 ### Why is the node identifier 10 bits by default?
 
