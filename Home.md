@@ -94,7 +94,7 @@ Today I realize that the 256 node variant is the most used.
 
 ### What is the difference between `TsidCreator` and `TsidFactory` classes?
 
-`TsidCreator` class is a utility class that provides methods to create the TSID variants preconfigured by this library.
+`TsidCreator` class the easiest way to generate TSIDs.
 
 `TsidFactory` class is the class that actually creates the TSIDs. This class can be configured to create TSIDs however you see fit. For example, you can change the amount of bits reserved for the node identifier, you can change the start date of the timestamp, you can change the random number generator, etc.
 
