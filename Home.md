@@ -22,30 +22,6 @@ You can call it whatever you see fit, as long as people know what you're talking
 
 In the end, it's just a name.
 
-### Why is the timestamp 42 bits?
-
-Because it was the default in Snowflake Twitter IDs.
-
-It was actually 41-bit in Twitter Snowflake. I added 1 bit to turn the TSID into an unsigned integer, doubling the lifetime of TSIDs. I've also done this so that the ordering of the integer is consistent with the ordering of the ID in the Crockford base-32 string.
-
-Some implementations of the concept have different bit counts for timestamps, for example Mastodon has 48 bits.
-
-In the current implementation of TSID Creator, this number of bits cannot be changed. Maybe in the future.
-
-### Why is the node identifier 10 bits by default?
-
-Because it was the default in Snowflake Twitter IDs.
-
-If you want, you can use any number of bits between 0 and 20. But if you do that, you're also changing the number of bits in the counter.
-
-In Twitter Snowflake, this node idea actually consisted of two parts: Datacenter ID and Worker ID. These two things added together give 10 bits.
-
-### Why is counter 12 bits by default?
-
-Because it was the default in Snowflake Twitter IDs.
-
-If you want you can use any number of bits between 0 and 22. But for that you have to change the number of bits of the node identifier.
-
 ### Why does the timestamp start on January 1, 2020?
 
 Because the TSID Creator was implemented that year and because there needed to be some "official" and easy to remember beginning.
@@ -127,6 +103,30 @@ Today I realize that the 256 node variant is the most used.
 `Tsid` class is a [value object](https://dev.to/kirekov/spring-boot-power-of-value-objects-1oah).
 
 In some applications it may be more convenient to use a value object than a basic data type like `long` or `String`.
+
+### Why is the timestamp 42 bits?
+
+Because it was the default in Snowflake Twitter IDs.
+
+It was actually 41-bit in Twitter Snowflake. I added 1 bit to turn the TSID into an unsigned integer, doubling the lifetime of TSIDs. I've also done this so that the ordering of the integer is consistent with the ordering of the ID in the Crockford base-32 string.
+
+Some implementations of the concept have different bit counts for timestamps, for example Mastodon has 48 bits.
+
+In the current implementation of TSID Creator, this number of bits cannot be changed. Maybe in the future.
+
+### Why is the node identifier 10 bits by default?
+
+Because it was the default in Snowflake Twitter IDs.
+
+If you want, you can use any number of bits between 0 and 20. But if you do that, you're also changing the number of bits in the counter.
+
+In Twitter Snowflake, this node idea actually consisted of two parts: Datacenter ID and Worker ID. These two things added together give 10 bits.
+
+### Why is counter 12 bits by default?
+
+Because it was the default in Snowflake Twitter IDs.
+
+If you want you can use any number of bits between 0 and 22. But for that you have to change the number of bits of the node identifier.
 
 ------------------------------------------------------
 
