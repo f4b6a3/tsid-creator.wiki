@@ -6,7 +6,7 @@ It's just a number made up of a timestamp and some random bits.
 
 It's actually quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
 
-TSID Creator is just one implementation of this concept.
+TSID Creator is just one implementation of that idea.
 
 ### Why the name "Time Sortable Identifier"?
 
