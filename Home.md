@@ -24,7 +24,7 @@ In the end, it's just a name.
 
 ### Why does the timestamp start on January 1, 2020?
 
-Because the TSID Creator was implemented that year and because there needed to be some "official" and easy to remember beginning.
+Because the TSID Creator was implemented that year and because there needed to be an easy-to-remember date.
 
 You can use whatever start date you want in your application. You just need to be consistent, I mean, if you decide to use the date 2022-12-22, you have to use it in the entire application, *always*.
 
