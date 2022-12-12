@@ -44,7 +44,7 @@ The function of the node identifier is to prevent collisions between IDs produce
 
 When you have more than one process generating IDs, there is a relatively high probability of a collision in a 64-bit ID. But when you say that each generator will have a unique node identifier in your application, you eliminate that collision probability.
 
-This can be a virtual machine ID, a container ID, a running process ID, etc. You are the one who says what it means within the context of your application.
+This can be a virtual machine ID, a container ID, a running process ID, an app instance ID etc. You are the one who says what it means within the context of your application.
 
 If you have only one process generating IDs, you don't have to worry about collisions within your application.
 
