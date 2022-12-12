@@ -60,7 +60,13 @@ Of course, the system clock can go backwards, causing the risk of identifier col
 
 ### Why is the random component split in two?
 
-I know it's a little confusing. When I first implemented TSID Creator, the last 22 bits were completely random. So I decided to split this chunk of bits into two subcomponents. These 22 bits can be called the "tail" or something like that. I keep calling it "random" because that's how it's implemented and because these subcomponents are still initialized randomly.
+I know it's a little confusing. When I first implemented TSID Creator, the last 22 bits were completely random. So I decided to split this chunk of bits into two subcomponents. I keep calling it "random" because these subcomponents are still initialized randomly.
+
+The two subcomponents *work together* to ensure uniqueness within the application context.
+
+The node identifier prevents collisions between more than one generator, making identifiers produced by different generators never collide.
+
+The counter avoids collisions in a single generator, ensuring that the generated identifier never collides with other identifiers produced by the same generator.
 
 ### Why Crockford base-32 encoding?
 
