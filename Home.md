@@ -62,7 +62,7 @@ Of course, the system clock can go backwards, causing the risk of identifier col
 
 I know it's a little confusing. When I first implemented TSID Creator, the last 22 bits were completely random. So I decided to split this chunk of bits into two subcomponents. I keep calling it "random" because these subcomponents are still initialized randomly.
 
-The two subcomponents *work together* to ensure uniqueness within the application context.
+The two subcomponents *work together* to ensure uniqueness within the application.
 
 The node identifier prevents collisions between more than one generator, making identifiers produced by different generators never collide.
 
