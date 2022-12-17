@@ -6,15 +6,17 @@ It's quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
 
 TSID Creator is just one implementation of that idea.
 
-### Why the name "Time Sortable Identifier"?
+### <strike>Why the name "Time Sortable Identifier"?</strike>
 
-Because at the time [I couldn't think of a better name](https://martinfowler.com/bliki/TwoHardThings.html). I don't even know if "sortable" is a dictionary word. So it's my fault. :)
+<strike>Because at the time [I couldn't think of a better name](https://martinfowler.com/bliki/TwoHardThings.html). I don't even know if "sortable" is a dictionary word. So it's my fault. :)</strike>
 
-This could be called, for example, [Time-Sorted Unique Identifier](https://vladmihalcea.com/uuid-database-primary-key/), Twitter Snowflake Identifier, Time Sequence Identifier, Time Stamp Identifier etc.
+<strike>This could be called, for example, Time-Sorted Unique Identifier, Twitter Snowflake Identifier, Time Sequence Identifier, Time Stamp Identifier etc.</strike>
 
-You can call it whatever you see fit, as long as people know what you're talking about.
+<strike>You can call it whatever you see fit, as long as people know what you're talking about.</strike>
 
-In the end, it's just a name.
+<strike>In the end, it's just a name.</strike>
+
+It is now called [Time-Sorted Unique Identifier](https://vladmihalcea.com/uuid-database-primary-key/). :)
 
 ### Why does the timestamp start on January 1, 2020?
 
