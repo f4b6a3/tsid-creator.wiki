@@ -6,7 +6,7 @@ It's quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
 
 TSID Creator is just one implementation of that idea.
 
-### <strike>Why the name "Time Sortable Identifier"?</strike>
+### Why the name "Time Sortable Identifier"?
 
 <strike>Because at the time [I couldn't think of a better name](https://martinfowler.com/bliki/TwoHardThings.html). I don't even know if "sortable" is a dictionary word. So it's my fault. :)</strike>
 
