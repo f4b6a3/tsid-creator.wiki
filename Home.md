@@ -76,7 +76,7 @@ Because it's ULID encoding and because it's very efficient.
 
 Nothing prevents you from encoding the TSID in an encoding of your choice, like [base-62](https://en.wikipedia.org/wiki/Base62) for example.
 
-In the current implementation of TSID Creator, this is the only encoding.
+<strike>In the current implementation of TSID Creator, this is the only encoding.</strike>
 
 ### Why are there 3 TSID variants (256, 1024 and 4096)?
 
