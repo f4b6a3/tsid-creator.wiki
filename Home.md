@@ -16,7 +16,7 @@ TSID Creator is just one implementation of that idea.
 
 <strike>In the end, it's just a name.</strike>
 
-It is now called [Time-Sorted Unique Identifier](https://vladmihalcea.com/uuid-database-primary-key/). :)
+It is now called [Time-Sorted Unique Identifier](https://vladmihalcea.com/uuid-database-primary-key/). Sounds better :)
 
 ### Why does the timestamp start on January 1, 2020?
 
