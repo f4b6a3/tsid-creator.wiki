@@ -22,7 +22,7 @@ It is now called [Time-Sorted Unique Identifier](https://vladmihalcea.com/uuid-d
 
 Because the TSID Creator was implemented that year and because there needed to be an easy-to-remember date.
 
-You can use whatever start date you want in your application. You just need to be consistent, I mean, if you decide to use the date 2022-12-22, you have to use it in the entire application, *always*.
+You can use whatever start date you want in your application. You just need to be consistent. I mean, if you decide to use the date 2022-12-22, you have to use it in the entire application, *always*.
 
 ### Why does the TSID's lifetime end in 69 or 139 years?
 
