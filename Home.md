@@ -26,7 +26,7 @@ You can use whatever start date you want in your application. You just need to b
 
 ### Why does the TSID's lifetime end in 69 or 139 years?
 
-Because those two are the durations that fit in 41 or 42 bits.
+Because those durations fit 41 or 42 bits.
 
 If your programming language or database only supports [signed integer](https://en.wikipedia.org/wiki/Signed_number_representations) data types, the first bit of the identifier will be used as a sign bit. This means that the limit will be reached in 69 years.
 
@@ -48,13 +48,13 @@ When you have more than one process generating IDs, there is a relatively high p
 
 This can be a virtual machine ID, a container ID, a running process ID, an app instance ID etc. You are the one who says what it means within the context of your application.
 
-If you have only one process generating IDs, you don't have to worry about collisions within your application.
+If you have only one process for generating IDs, you don't have to worry about collisions within your application.
 
 ### What is a counter?
 
 It's just a bunch of bits that are incremented each time a new identifier is generated. And when the timestamp changes, these bits are randomly reset.
 
-The function of these bits is to ensure that the identifiers are always monotonic, I mean, that an identifier is always greater than the previous identifier.
+The function of these bits is to ensure that the identifiers are always monotonic. I mean, that an identifier is always greater than the previous identifier.
 
 This prevents collisions between identifiers created by the same generator. Since identifiers never go backwards, there is no risk of collision with identifiers that were previously created by a single generator.
 
@@ -80,7 +80,7 @@ Nothing prevents you from encoding the TSID in an encoding of your choice, like 
 
 ### Why are there 3 TSID variants (256, 1024 and 4096)?
 
-This too can seem confusing.
+This can also seem confusing.
 
 But, in fact, there is only one type of identifier implemented by TSID Creator.
 
@@ -92,15 +92,15 @@ Today I realize that the 256 node variant is the most used.
 
 ### What is the difference between `TsidCreator` and `TsidFactory` classes?
 
-`TsidCreator` class the easiest way to generate TSIDs.
+`TsidCreator` class is the easiest way to generate TSIDs.
 
-`TsidFactory` class is the class that actually creates the TSIDs. This class can be configured to create TSIDs however you see fit. For example, you can change the amount of bits reserved for the node identifier, you can change the start date of the timestamp, you can change the random number generator, etc.
+`TsidFactory` class is the factory that actually creates the TSIDs. This class can be configured to create TSIDs however you see fit. For example, you can change the amount of bits reserved for the node identifier, you can change the start date of the timestamp, you can change the random number generator, etc.
 
 ### What is the `Tsid` class?
 
 `Tsid` class is a [value object](https://dev.to/kirekov/spring-boot-power-of-value-objects-1oah).
 
-In some applications it may be more convenient to use a value object than a basic data type like `long` or `String`.
+In some applications, it may be more convenient to use a value object than a basic data type like `long` or `String`.
 
 ### Why is the timestamp 42 bits?
 
@@ -108,7 +108,7 @@ Because it was the default in Snowflake Twitter IDs.
 
 In fact, the Twitter Snowflake timestamp is 41 bits long. I added 1 bit to turn the TSID into an *unsigned* integer, doubling the lifetime of TSIDs. It also made integer format sorting consistent with string format sorting.
 
-Some implementations of the concept have different bit counts for timestamps, for example the Mastodon timestamp is 48 bits long.
+Some implementations of the concept have different bit counts for timestamps. For example, the Mastodon timestamp is 48 bits long.
 
 In the current implementation of TSID Creator, this number of bits cannot be changed.
 
@@ -124,7 +124,7 @@ In Twitter Snowflake, this node idea actually consisted of two parts: Datacenter
 
 Because it was the default in Snowflake Twitter IDs.
 
-If you want you can use any number of bits between 2 and 22. But for that you have to change the number of bits of the node identifier.
+If you want, you can use any number of bits between 2 and 22. But for that you have to change the number of bits of the node identifier.
 
 ------------------------------------------------------
 
