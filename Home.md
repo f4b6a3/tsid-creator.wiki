@@ -46,7 +46,7 @@ If your application only has one process generating IDs, you don't have to be co
 
 ### What is a counter?
 
-It includes a group of bits that go up with each new identifier made, and when the timestamp changes, these bits are randomly reset.
+It is a group of bits that go up with each new identifier made, and when the timestamp changes, these bits are randomly reset.
 
 The reason for these bits is to keep the identifiers in order, making sure each new identifier is always bigger than the one before. This process stops identifiers created by the same generator from accidentally being the same because they always move forward and don't go back to previous values.
 
