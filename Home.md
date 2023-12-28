@@ -8,13 +8,11 @@ TSID Creator is just one implementation of that idea.
 
 ### Why the name "Time Sortable Identifier"?
 
-<strike>Because at the time [I couldn't think of a better name](https://martinfowler.com/bliki/TwoHardThings.html). I don't even know if "sortable" is a dictionary word. So it's my fault. :)</strike>
+<strike>At the time, I couldn't come up with a more fitting name, and I'm not even certain if "sortable" is a recognized word. So, that's on me. :)</strike>
 
-<strike>This could be called, for example, Time-Sorted Unique Identifier, Twitter Snowflake Identifier, Time Sequence Identifier, Time Stamp Identifier etc.</strike>
+<strike>You might refer to it as a Time-Sorted Unique Identifier, Twitter Snowflake Identifier, Time Sequence Identifier, Time Stamp Identifier, or any other term that suits your preference, as long as it conveys the intended meaning.</strike>
 
-<strike>You can call it whatever you see fit, as long as people know what you're talking about.</strike>
-
-<strike>In the end, it's just a name.</strike>
+<strike>Ultimately, it's just a name, and you're free to choose one that resonates with people and effectively communicates the concept.</strike>
 
 It is now called [Time-Sorted Unique Identifier](https://vladmihalcea.com/uuid-database-primary-key/). Sounds better. :)
 
