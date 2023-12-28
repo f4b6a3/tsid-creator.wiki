@@ -24,13 +24,13 @@ The TSID Creator was introduced in that particular year. In your application, yo
 
 ### Why does the TSID's lifetime end in 69 or 139 years?
 
-Because those durations fit 41 or 42 bits.
+Because these durations are the maximum that 41 or 42 bits can accommodate.
 
-If your programming language or database only supports [signed integer](https://en.wikipedia.org/wiki/Signed_number_representations) data types, the first bit of the identifier will be used as a sign bit. This means that the limit will be reached in 69 years.
+If your programming language or database exclusively supports signed integer data types, the initial bit of the identifier will function as a sign bit. Consequently, the threshold will be reached within 69 years.
 
-In languages and databases that support *unsigned* integers, the limit is 139 years.
+In programming languages and databases that support unsigned integers, the threshold extends to 139 years.
 
-If the identifier is stored in string format or in byte array format, which might not be common for a 64-bit value, the limit is also 139 years.
+If the identifier is stored in string or byte array format, an uncommon practice for a 64-bit value, the limitation also extends to 139 years.
 
 ### What happens when the timestamp reaches its limit?
 
