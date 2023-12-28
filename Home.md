@@ -20,9 +20,7 @@ It is now called [Time-Sorted Unique Identifier](https://vladmihalcea.com/uuid-d
 
 ### Why does the timestamp start on January 1, 2020?
 
-Because the TSID Creator was implemented that year and because there needed to be an easy-to-remember date.
-
-You can use whatever start date you want in your application. You just need to be consistent. I mean, if you decide to use the date 2022-12-22, you have to use it in the entire application, *always*.
+The TSID Creator was introduced in that particular year. In your application, you have the flexibility to choose any starting date you prefer, but it's essential to maintain consistency. For instance, if you opt for the date 1990-01-01, ensure its uniform use throughout the entire application.
 
 ### Why does the TSID's lifetime end in 69 or 139 years?
 
