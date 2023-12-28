@@ -1,5 +1,7 @@
 ## (Not So) Frequently Asked Questions
 
+<p align='right'><i>On television, nothing is created, everything is copied.</i><br>&ndash; Abelardo Barbosa</p>
+
 ### What is a TSID?
 
 It's quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
