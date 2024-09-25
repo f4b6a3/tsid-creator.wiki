@@ -12,7 +12,7 @@ TSID Creator is just an implementation of Snowflake ID.
 
 <strike>At the time, I couldn't come up with a more fitting name, and I'm not even certain if "sortable" is a recognized word. So, that's on me. :)</strike>
 
-<strike>You might refer to it as a Time-Sorted Unique Identifier, Twitter Snowflake Identifier, Time Sequence Identifier, Time Stamp Identifier, or any other term that suits your preference, as long as it conveys the intended meaning.</strike>
+<strike>You might refer to it as a Time-Sorted Identifier, Twitter Snowflake Identifier, Time Series Identifier, Time Stamp Identifier, or any other term that suits your preference, as long as it conveys the intended meaning.</strike>
 
 <strike>Ultimately, it's just a name, and you're free to choose one that resonates with people and effectively communicates the concept.</strike>
 
