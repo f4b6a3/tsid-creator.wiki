@@ -6,7 +6,7 @@
 
 It's quite an [old idea](https://en.wikipedia.org/wiki/Snowflake_ID).
 
-TSID Creator is just one implementation of that idea.
+TSID Creator is just an implementation of Snowflake ID.
 
 ### Why the name "Time Sortable Identifier"?
 
